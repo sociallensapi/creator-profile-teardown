@@ -101,6 +101,8 @@ A markdown report with:
 - MCP server: https://github.com/sociallensapi/sociallens-mcp
 - Setup guide for the MCP server: https://sociallens.dev/blog/social-media-mcp-server-ai-agent-data
 
+Full guide: https://sociallens.dev/blog/content-formula-any-creator-teardown
+
 ## License
 
 MIT. See the LICENSE file.
